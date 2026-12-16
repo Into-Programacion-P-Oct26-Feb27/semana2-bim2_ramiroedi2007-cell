@@ -34,7 +34,7 @@ public class Ejemplo011 {
         
         int tamanio = arreglo1.length;
         /*
-        El .length devuelve la cantidad de elementos de arreglo 
+        El .length devuelve la cantidad de elementos de un arreglo 
         */
         
         System.out.printf("%d\n",tamanio);
