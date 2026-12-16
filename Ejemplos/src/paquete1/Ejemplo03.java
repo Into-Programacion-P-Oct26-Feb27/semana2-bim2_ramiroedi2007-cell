@@ -28,7 +28,7 @@ public class Ejemplo03 {
         int[] arreglo3 = {5, 10, 15, 20, 25}; // sin new
         
         int tamanio = arreglo3.length;
-        System.out.printf("%s",tamanio);
+        System.out.printf("%d ",tamanio);
         
         // arreglo de doubles - 3 elementos
         double[] arreglo4 = {5.1, 10.2, 15.2}; // sin new
